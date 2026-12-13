@@ -63,7 +63,7 @@ The datasets are not included in this repository. Download them from Kaggle:
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/Face_Detection_Emotion_Classification.git
+git clone https://github.com/jyfn7vgbrb-svg/Face_Detection_Emotion_Classification.git
 cd Face_Detection_Emotion_Classification
 python -m venv venv
 ```
@@ -105,7 +105,7 @@ Python, OpenCV, NumPy, TensorFlow / Keras, Matplotlib, Pandas
 
 ## Author
 
-**Albert Zaqaryan**
+**Erik Hovhannisyan**
 
 ## License
 
