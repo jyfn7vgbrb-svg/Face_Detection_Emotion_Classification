@@ -1,4 +1,5 @@
 # Face Detection & Emotion Classification
+<img width="1280" height="640" alt="banner" src="https://github.com/user-attachments/assets/31e2c6dc-bf65-4b90-acff-58bac1d8dd47" />
 
 A deep learning project for **real-time face detection and emotion classification** with convolutional neural networks (CNNs). The program finds a face in the webcam feed and predicts its emotion.
 
